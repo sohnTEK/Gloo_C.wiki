@@ -1,0 +1,1 @@
+    struct GlooHandler *gloo_connect(char *ip, int port);
